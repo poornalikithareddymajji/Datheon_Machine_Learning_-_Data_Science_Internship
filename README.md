@@ -27,6 +27,52 @@ TASK 2:
 * RMSE, MAE, and $R^2$ benchmarking with predicted vs. actual scatter plots and residual distribution curves
 ### Files
 * 'california_housing_regularization.ipynb' — Notebook with preprocessing, tuning, metrics, and diagnostic plots
-* 'housing.txt' — Housing dataset (optional local starter file; falls back to Scikit-Learn's California Housing dataset if absent)
+* 'housing.txt' — Housing dataset
 ### How to Run
 Upload california_housing_regularization.ipynb (and housing.txt if using a local file) to Google Colab or open in Jupyter, then run all cells from top to bottom.
+
+
+TASK 3: 
+# Task 3: Telco Customer Churn Prediction
+* Binary classification on the Telco Customer Churn dataset to predict customer churn (Churn: Yes/No) using ensemble tree models and class-imbalance handling.
+* Comparing Random Forest and XGBoost classifiers inside leak-free imblearn pipelines.
+* Data cleaning (customerID removal, converting TotalCharges to numeric, handling missing/incomplete rows) and class imbalance inspection.
+* StandardScaler for numeric features and OneHotEncoder for categorical features via ColumnTransformer.
+* SMOTE oversampling applied strictly within training folds during stratified cross-validation and model training.
+* Stratified 5-fold cross-validation and test evaluation using ROC-AUC, classification reports, ROC curves, confusion matrices, and top-10 feature importance plots.
+### Files
+* Telco_Customer_Churn_Prediction.ipynb — Step-by-step Colab notebook with data cleaning, EDA, SMOTE pipelines, evaluation metrics, and plots.
+* Telco Customer Churn dataset (.csv or .txt) — Uploaded when running the notebook.
+
+### How to Run
+Upload Task3_Telco_Customer_Churn_Prediction.ipynb to Google Colab (or open in Jupyter), upload your Telco Customer Churn dataset file when prompted, and run all cells from top to bottom.
+
+
+TASK 4:
+# Task 3: Telco Customer Churn Prediction
+* Binary classification on the Telco Customer Churn dataset to predict customer churn (Churn: Yes/No) using ensemble tree models and class-imbalance handling.
+* Comparing Random Forest and XGBoost classifiers inside leak-free imblearn pipelines.
+* Data cleaning (customerID removal, converting TotalCharges to numeric, handling missing/incomplete rows) and class imbalance inspection.
+* StandardScaler for numeric features and OneHotEncoder for categorical features via ColumnTransformer.
+* SMOTE oversampling applied strictly within training folds during stratified cross-validation and model training.
+* Stratified 5-fold cross-validation and test evaluation using ROC-AUC, classification reports, ROC curves, confusion matrices, and top-10 feature importance plots.
+### Files
+* Task3_Telco_Customer_Churn_Prediction.ipynb — Step-by-step Colab notebook with data cleaning, EDA, SMOTE pipelines, evaluation metrics, and plots.
+* Telco Customer Churn dataset (.csv or .txt) — Uploaded when running the notebook.
+### How to Run
+Upload Task3_Telco_Customer_Churn_Prediction.ipynb to Google Colab (or open in Jupyter), upload your Telco Customer Churn dataset file when prompted, and run all cells from top to bottom.
+
+
+
+
+
+
+
+
+
+
+
+Upload Task3_Telco_Customer_Churn_Prediction.ipynb to Google Colab (or open in Jupyter), upload your Telco Customer Churn dataset file when prompted, and run all cells from top to bottom.
+
+
+TASK 4: 
